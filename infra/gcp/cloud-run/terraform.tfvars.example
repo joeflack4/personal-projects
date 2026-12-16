@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars (git-ignored) and fill in. The real values are in the repo's
+# GitHub secrets (TF_VAR_PROJECT_ID, TF_VAR_PROJECT_NUMBER) and in Joe's email.
+project_id     = "YOUR-PROJECT-ID"
+project_number = "YOUR-PROJECT-NUMBER"
+
+# Optional alert-only budget for the whole project:
+# create_alert_budget = true
+# billing_account_id  = "XXXXXX-XXXXXX-XXXXXX"
+# alert_budget_usd    = 5
