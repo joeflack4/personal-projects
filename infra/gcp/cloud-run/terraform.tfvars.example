@@ -1,5 +1,5 @@
 # Copy to terraform.tfvars (git-ignored) and fill in. The real values are in the repo's
-# GitHub secrets (TF_VAR_PROJECT_ID, TF_VAR_PROJECT_NUMBER) and in Joe's email.
+# GitHub secrets (TF_VAR_PROJECT_ID, TF_VAR_PROJECT_NUMBER).
 project_id     = "YOUR-PROJECT-ID"
 project_number = "YOUR-PROJECT-NUMBER"
 
