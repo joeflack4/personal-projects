@@ -105,7 +105,8 @@ def cmd_ocr(a):
     roi = tuple(float(x) for x in a.roi.split(",")) if a.roi else DEFAULT_ROI
     pages = []
     for i, p in enumerate(imgs, 1):
-        pages.append(ocr_image(p, roi))
+        cache = p.with_suffix(".lines.json")
+        pages.append(json.loads(cache.read_text()) if cache.exists() and not a.roi else ocr_image(p, roi))
         print(f"\rOCR {i}/{len(imgs)}", end="", file=sys.stderr)
     print(file=sys.stderr)
     lines = pages and stitch(pages)
@@ -113,6 +114,69 @@ def cmd_ocr(a):
     header = f"# transcript of {folder.name} ({len(imgs)} screenshots, OCR {dt.datetime.now():%Y-%m-%d %H:%M})\n"
     dest.write_text(header + "\n".join(lines) + "\n")
     print(dest)
+
+
+# ---------- capture ----------
+MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+DATE_RE = re.compile(rf"\b({MONTHS}) (\d{{1,2}}), (\d{{4}})\b")
+
+
+def find_window(owner="Discord") -> int:
+    import Quartz
+    wins = Quartz.CGWindowListCopyWindowInfo(Quartz.kCGWindowListOptionAll, Quartz.kCGNullWindowID)
+    best = None
+    for w in wins:
+        if w.get("kCGWindowOwnerName") == owner and w.get("kCGWindowLayer") == 0:
+            b = w.get("kCGWindowBounds", {})
+            area = b.get("Width", 0) * b.get("Height", 0)
+            if best is None or area > best[0]:
+                best = (area, int(w["kCGWindowNumber"]))
+    if not best:
+        sys.exit(f"no {owner} window found")
+    return best[1]
+
+
+def page_dates(lines: list[str]) -> list[dt.date]:
+    out = []
+    for l in lines:
+        for m in DATE_RE.finditer(l):
+            try:
+                out.append(dt.datetime.strptime(" ".join(m.groups()), "%B %d %Y").date())
+            except ValueError:
+                pass
+    today = dt.date.today()
+    if any(re.search(r"\bYesterday at\b", l) for l in lines):
+        out.append(today - dt.timedelta(days=1))
+    if any(re.search(r"\bToday at\b", l) for l in lines):
+        out.append(today)
+    return out
+
+
+def cmd_capture(a):
+    """Screenshot the Discord window into the next numbered file; print one status line."""
+    import subprocess
+    folder = Path(a.folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    wid = a.window or find_window()
+    imgs = list_images(folder)
+    n = len(imgs) + 1
+    dest = folder / f"{n:04d}.png"
+    subprocess.run(["screencapture", "-x", "-o", "-l", str(wid), str(dest)], check=True)
+    lines = ocr_image(dest)
+    prev = folder / f"{n - 1:04d}.lines.json"
+    if prev.exists() and json.loads(prev.read_text()) == lines:
+        dest.unlink()
+        print(f"SAME as {n - 1:04d} (not saved): loading or at the top")
+        return
+    (folder / f"{n:04d}.lines.json").write_text(json.dumps(lines))
+    dates = page_dates(lines)
+    earliest = min(dates).isoformat() if dates else "-"
+    stop = ""
+    if a.since and dates and min(dates) < dt.date.fromisoformat(a.since):
+        stop = "  STOP: reached a date before --since"
+    if any("Welcome to #" in l or "This is the start of the #" in l for l in lines):
+        stop = "  STOP: channel start"
+    print(f"{n:04d} saved  lines={len(lines)}  earliest_date={earliest}{stop}")
 
 
 # ---------- state ----------
@@ -159,6 +223,11 @@ def main():
     s.add_argument("channel", nargs="?")
     s.add_argument("--date", help="YYYY-MM-DD (default today)")
     s.set_defaults(func=cmd_state)
+    c = sub.add_parser("capture", help="screenshot the Discord window into the next file (no image output)")
+    c.add_argument("folder")
+    c.add_argument("--since", help="YYYY-MM-DD: say STOP once an older date divider is visible")
+    c.add_argument("--window", type=int, help="CGWindowID (default: largest Discord window)")
+    c.set_defaults(func=cmd_capture)
     n = sub.add_parser("new-run", help="make a screenshot folder for a channel")
     n.add_argument("channel")
     n.set_defaults(func=cmd_newrun)

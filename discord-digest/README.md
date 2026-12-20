@@ -23,7 +23,7 @@ discord-digest/
   scripts/discord_digest.py   OCR, stitching, run state
   data/                       gitignored: never commit
     state.json                last run date per channel
-    screenshots/<stamp>_<channel>/0001.jpg ...   0001 = newest
+    screenshots/<stamp>_<channel>/0001.png ...   0001 = newest (+ .lines.json OCR cache)
     screenshots/<stamp>_<channel>.txt            transcript from `ocr`
     summaries/<date>.md                           digests
 ```
@@ -33,6 +33,7 @@ Requires macOS and [uv](https://docs.astral.sh/uv/) (dependencies install on fir
 
 ```bash
 ./discord-digest new-run home                 # make + print a screenshot folder for a run
+./discord-digest capture <dir> --since 2026-11-20   # screenshot Discord window to next file
 ./discord-digest ocr data/screenshots/<dir>   # OCR -> data/screenshots/<dir>.txt
 ./discord-digest state get                    # all channel state
 ./discord-digest state get home               # last run date for one channel
@@ -43,16 +44,17 @@ Requires macOS and [uv](https://docs.astral.sh/uv/) (dependencies install on fir
 | Command | Arguments | What it does |
 |---|---|---|
 | `new-run <channel>` | | Creates `data/screenshots/<YYYY-MM-DD_HHMM>_<channel>/` and prints the path. |
+| `capture <folder>` | `--since YYYY-MM-DD` print STOP once an older date divider is visible<br>`--window ID` CGWindowID (default: largest Discord window) | Saves the Discord window to the next `NNNN.png` with `screencapture` (needs Screen Recording permission for the calling app), OCRs it, caches lines in `NNNN.lines.json`, prints one status line. Drops a shot identical to the previous one (`SAME`). |
 | `ocr <folder>` | `-o/--out FILE` output path (default `<folder>.txt`)<br>`--roi x0,y0,x1,y1` crop as fractions of the image (default `0.17,0.07,0.83,0.935`, Discord's message pane)<br>`--chronological` file names already sort oldest-first | OCRs every `.png/.jpg` in the folder, orders them oldest-first, removes lines that overlap between consecutive shots, writes one transcript. |
 | `state get [channel]` | | Prints the whole state JSON, or one channel's `last_run` date (falls back to `default_since`). |
 | `state set <channel>` | `--date YYYY-MM-DD` (default today) | Records the run date. |
 
 ## Capture conventions (used by the skill)
-- Discord window at its usual size; member list may be open (the default ROI crops it).
-- Start at the newest message, then repeat: screenshot at scale 1 → save as the next
-  number → scroll up `dy -15` over the message pane. Stop once a date divider older
-  than the start date is visible.
-- File names sort newest-first (`0001.jpg` newest); `ocr` reverses them.
+- Start at the newest message, then repeat: `capture` → scroll up (`dy -20` over the message
+  pane, about 85% of a screen) until `capture` prints `STOP`.
+- Screenshots never pass through the agent's context, so a month of a busy channel is cheap.
+- File names sort newest-first (`0001.png` newest); `ocr` reverses them.
+- Default OCR crop assumes the Discord window's usual layout (sidebars and member list cropped).
 
 ## Last run
 The last run date per channel lives in `data/state.json` (gitignored so weekly runs
