@@ -139,11 +139,15 @@ def find_window(owner="Discord") -> int:
 def page_dates(lines: list[str]) -> list[dt.date]:
     out = []
     for l in lines:
-        for m in DATE_RE.finditer(l):
+        # Only Discord's day dividers: a line that is just "Month D, YYYY" (not dates in message text).
+        m = DATE_RE.fullmatch(l.strip().replace("NEW", "").strip())
+        if m:
             try:
-                out.append(dt.datetime.strptime(" ".join(m.groups()), "%B %d %Y").date())
+                d = dt.datetime.strptime(" ".join(m.groups()), "%B %d %Y").date()
             except ValueError:
-                pass
+                continue
+            if d.year >= 2015:  # Discord-era; guards OCR year misreads
+                out.append(d)
     today = dt.date.today()
     if any(re.search(r"\bYesterday at\b", l) for l in lines):
         out.append(today - dt.timedelta(days=1))
