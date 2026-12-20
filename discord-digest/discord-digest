@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Wrapper: ./discord-digest <command> ...  (see README)
+exec uv run --script "$(dirname "$0")/scripts/discord_digest.py" "$@"

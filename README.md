@@ -14,6 +14,7 @@ Some repos below are private; those links work only for me.
 | workflowy-agent-integration (private) | Lets AI agents read and work through a task backlog kept in WorkFlowy | [🔗](https://github.com/joeflack4/workflowy-agent-integration "workflowy-agent-integration repo") | |
 | shared-claude-skills (private) | My Claude Code skills, kept in sync with my Claude account | [🔗](https://github.com/joeflack4/shared-claude-skills "shared-claude-skills repo") | |
 | job-hunt (private) | Job postings I track, clustered into role families (k-means) with a skill gap report, served as a web app over SQLite that rebuilds when the data changes. [Skills](#job-hunt) | [🔗](https://github.com/joeflack4/job-hunt "job-hunt repo") | |
+| discord-digest | Weekly summaries of busy Discord channels without a bot: background screenshots + on-device OCR, summarized by Claude | [🔗](discord-digest/) | |
 
 ## Project details
 
