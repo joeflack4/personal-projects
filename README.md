@@ -8,9 +8,8 @@ Some repos below are private; those links work only for me.
 | Project | Description | Repo | Demo |
 |---|---|:---:|:---:|
 | Genonaut | Recommender systems and perpetual generation for generative AI | [🔗](https://github.com/joeflack4/genonaut "Genonaut repo") | |
-| CarePath | An AI assistant backend that helps patients understand their health history and upcoming care | [🔗](https://github.com/joeflack4/CarePath "CarePath repo") | |
+| [CarePath](docs/carepath.md) | A healthcare app with three features: an AI chatbot over a mock medical record, a SMART on FHIR growth chart, and an HL7 v2 lab feed dashboard (all synthetic data) | [🔗](https://github.com/joeflack4/CarePath "CarePath repo") | [🔗](https://jf4.dev/carepath "CarePath live demo") |
 | Agent skill costs | See what each of your Claude Code skills costs, across all your computers | [🔗](https://github.com/joeflack4/skill-costs "skill-costs repo") | [🔗](https://github.com/joeflack4/skill-costs/blob/main/docs/images/dashboard.jpg "Dashboard screenshot") |
-| Healthcare demo apps (private) | Demo apps (a SMART on FHIR growth chart and an HL7 v2 lab feed dashboard), deployed to Cloud Run | [🔗](https://github.com/joeflack4/job-hunt-demo-projects-bch-fullstack-js "Job-hunt demos repo") | [🔗](https://bch-growth-chart-358109219573.us-central1.run.app "Growth chart demo") [🔗](https://bch-lab-feed-358109219573.us-central1.run.app "Lab feed demo") |
 | WorkFlowy agent integration (private) | Lets AI agents read and work through a task backlog kept in WorkFlowy | [🔗](https://github.com/joeflack4/workflowy-agent-integration "workflowy-agent-integration repo") | |
 | Shared Claude skills (private) | My Claude Code skills, kept in sync with my Claude account | [🔗](https://github.com/joeflack4/shared-claude-skills "shared-claude-skills repo") | |
 | [Job hunt dashboard](docs/job-hunt.md) (private) | Job postings I track, clustered into role families (k-means) with a skill gap report, served as a web app over SQLite that rebuilds when the data changes. | [🔗](https://github.com/joeflack4/job-hunt "job-hunt repo") | |
