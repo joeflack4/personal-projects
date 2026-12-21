@@ -8,7 +8,7 @@ Some repos below are private; those links work only for me.
 | Project | Description | Repo | Demo |
 |---|---|:---:|:---:|
 | Genonaut | Recommender systems and perpetual generation for generative AI | [🔗](https://github.com/joeflack4/genonaut "Genonaut repo") | |
-| [CarePath](docs/carepath.md) | A healthcare app with three features: an AI chatbot over a mock medical record, a SMART on FHIR growth chart, and an HL7 v2 lab feed dashboard (all synthetic data) | [🔗](https://github.com/joeflack4/CarePath "CarePath repo") | [🔗](https://jf4.dev/carepath "CarePath live demo") |
+| [CarePath](docs/carepath.md) | An AI-powered health record app with patient and admin sign-in, an AI assistant that answers from the record, SMART on FHIR growth charts, and an HL7 v2 lab feed (all synthetic data) | [🔗](https://github.com/joeflack4/CarePath "CarePath repo") | [🔗](https://jf4.dev/carepath "CarePath live demo") |
 | Agent skill costs | See what each of your Claude Code skills costs, across all your computers | [🔗](https://github.com/joeflack4/skill-costs "skill-costs repo") | [🔗](https://github.com/joeflack4/skill-costs/blob/main/docs/images/dashboard.jpg "Dashboard screenshot") |
 | WorkFlowy agent integration (private) | Lets AI agents read and work through a task backlog kept in WorkFlowy | [🔗](https://github.com/joeflack4/workflowy-agent-integration "workflowy-agent-integration repo") | |
 | Shared Claude skills (private) | My Claude Code skills, kept in sync with my Claude account | [🔗](https://github.com/joeflack4/shared-claude-skills "shared-claude-skills repo") | |
