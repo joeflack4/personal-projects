@@ -43,6 +43,21 @@ A plain-text corpus of the job postings I track, with analyses and a web app on 
 - Regex-based skill extraction from a controlled vocabulary
 - pytest, Docker, Google Cloud Run, GitHub Actions (keyless Workload Identity Federation, path-based change detection)
 
+## Contributions
+
+Open source projects I've contributed to.
+
+| Project | Description | Repo |
+|---|---|:---:|
+| darkmatter | A visual interface for interpreting high-dimensional data | [🔗](https://github.com/darkshapes/darkmatter "darkmatter repo") |
+| setuptools | The build and packaging system for Python | [🔗](https://github.com/pypa/setuptools "setuptools repo") |
+| LinkML | A modeling language and toolkit for describing and validating linked data | [🔗](https://github.com/linkml/linkml "LinkML repo") |
+| SSSOM | A standard and Python toolkit ([sssom-py](https://github.com/mapping-commons/sssom-py)) for sharing mappings between ontologies | [🔗](https://github.com/mapping-commons/sssom "SSSOM repo") |
+| Ontology Access Kit | A Python library and command line tool for working with ontologies | [🔗](https://github.com/INCATools/ontology-access-kit "Ontology Access Kit repo") |
+| json-to-graphql-query | A JavaScript module that turns objects into GraphQL query syntax | [🔗](https://github.com/vkolgi/json-to-graphql-query "json-to-graphql-query repo") |
+| JavaRosa | The core Java library behind many Open Data Kit (ODK) form tools | [🔗](https://github.com/getodk/javarosa "JavaRosa repo") |
+| IJavascript | A JavaScript kernel for Jupyter notebooks | [🔗](https://github.com/n-riesco/ijavascript "IJavascript repo") |
+
 ## Infrastructure
 
 The [Terraform for the Google Cloud Run setup](infra/gcp/cloud-run/) that hosts my demos.
