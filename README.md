@@ -18,6 +18,23 @@ Some repos below are private; those links work only for me.
 | Low | Job hunt dashboard (private) | Job postings I track, clustered into role families (k-means) with a skill gap report, served as a web app over SQLite that rebuilds when the data changes. [[Article](docs/job-hunt.md)]| [🔗](https://github.com/joeflack4/job-hunt "job-hunt repo") | |
 | Low | Discord digest | Weekly summaries of busy Discord channels without a bot: background screenshots + on-device OCR, summarized by Claude | [🔗](discord-digest/) | |
 
+## Project Skills
+
+Skills and technologies used in each project above.
+
+| Project | Skills |
+|---|---|
+| Genonaut | Python, FastAPI, SQLAlchemy, Alembic, Celery, Redis, PostgreSQL, ComfyUI, React, TypeScript, Vite, MUI, TanStack Query, Vitest, Playwright, pytest, Terraform, AWS (ECS, RDS, ElastiCache, ALB, ECR, S3, CloudFront, VPC, IAM), Docker, GitHub Actions |
+| [CarePath](docs/carepath.md) | Python, FastAPI, React, TypeScript, Vite, Tailwind, Qwen3 (Hugging Face), torch, transformers, llama-cpp-python, SMART on FHIR, HL7 FHIR R4, HL7 v2 (MLLP), OAuth 2.0, LOINC, REST API, RAG, AI agents (tool calling, evaluation, outcome verification, human approval, guardrails, audit trails), Google Cloud Run, AWS (EKS, CloudFront, S3, IAM, VPC), Terraform, MongoDB, Docker, Kubernetes, GitHub Actions |
+| Mission Control (fork) | TypeScript, Next.js, React, Node.js, SQLite, AI agents (outcome verification, observability, cost tracking) |
+| [My agent setup](docs/agent-setup.md) | Claude Code, AI agents, orchestration, MCP, skills, scheduled tasks, cost tracking |
+| XFormTest | Java, Gradle, Maven, JavaRosa, XForms, ODK, Python, Sphinx, pyxform, Make |
+| Agent skill costs | Python, Starlette, PostgreSQL, Tailwind, Docker, Google Cloud Run, Terraform, GitHub Actions, pytest |
+| WorkFlowy agent integration | Python, MCP, Claude Code, AI agents |
+| Shared Claude skills | Claude Code skills, Markdown, Git, GitHub |
+| [Job hunt dashboard](docs/job-hunt.md) | Python, FastAPI, Jinja2, SQLite (FTS5), scikit-learn (k-means), NumPy, SciPy, pytest, Make, Docker, Google Cloud Run, GitHub Actions |
+| Discord digest | Python, uv, macOS Vision OCR, Claude Code skills, computer use, AI agents |
+
 ## Contributions
 
 Open source projects I've contributed to.
