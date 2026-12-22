@@ -5,16 +5,16 @@ Some repos below are private; those links work only for me.
 
 ## Projects
 
-| Project | Description | Repo | Live |
-|---|---|:---:|:---:|
-| Genonaut | Recommender systems and perpetual generation for generative AI | [🔗](https://github.com/joeflack4/genonaut "Genonaut repo") | |
-| CarePath | An AI-powered health record app with patient and admin sign-in, an AI assistant that answers from the record, SMART on FHIR growth charts, and an HL7 v2 lab feed (all synthetic data) [[Article](docs/carepath.md)] | [🔗](https://github.com/joeflack4/CarePath "CarePath repo") | [🔗](https://jf4.dev/carepath "CarePath live demo") |
-| Agent skill costs | See what each of your Claude Code skills costs, across all your computers | [🔗](https://github.com/joeflack4/skill-costs "skill-costs repo") | [🔗](https://github.com/joeflack4/skill-costs/blob/main/docs/images/dashboard.jpg "Dashboard screenshot") |
-| WorkFlowy agent integration (private) | Lets AI agents read and work through a task backlog kept in WorkFlowy | [🔗](https://github.com/joeflack4/workflowy-agent-integration "workflowy-agent-integration repo") | |
-| Shared Claude skills (private) | My Claude Code skills, kept in sync with my Claude account | [🔗](https://github.com/joeflack4/shared-claude-skills "shared-claude-skills repo") | |
-| Job hunt dashboard (private) | Job postings I track, clustered into role families (k-means) with a skill gap report, served as a web app over SQLite that rebuilds when the data changes. [[Article](docs/job-hunt.md)]| [🔗](https://github.com/joeflack4/job-hunt "job-hunt repo") | |
-| Discord digest | Weekly summaries of busy Discord channels without a bot: background screenshots + on-device OCR, summarized by Claude | [🔗](discord-digest/) | |
-| XFormTest | A tool for creating and running automated tests of XForms, the survey form format used by Open Data Kit | [🔗](https://github.com/PMA-2020/xform-test "XFormTest repo") | |
+| Complexity | Project | Description | Repo | Live |
+|---|---|---|:---:|:---:|
+| Fair | Genonaut | Recommender systems and perpetual generation for generative AI | [🔗](https://github.com/joeflack4/genonaut "Genonaut repo") | |
+| Fair | CarePath | An AI-powered health record app with patient and admin sign-in, an AI assistant that answers from the record, SMART on FHIR growth charts, and an HL7 v2 lab feed (all synthetic data) [[Article](docs/carepath.md)] | [🔗](https://github.com/joeflack4/CarePath "CarePath repo") | [🔗](https://jf4.dev/carepath "CarePath live demo") |
+| Fair | XFormTest | A tool for creating and running automated tests of XForms, the survey form format used by Open Data Kit | [🔗](https://github.com/PMA-2020/xform-test "XFormTest repo") | |
+| Low | Agent skill costs | See what each of your Claude Code skills costs, across all your computers | [🔗](https://github.com/joeflack4/skill-costs "skill-costs repo") | [🔗](https://github.com/joeflack4/skill-costs/blob/main/docs/images/dashboard.jpg "Dashboard screenshot") |
+| Low | WorkFlowy agent integration (private) | Lets AI agents read and work through a task backlog kept in WorkFlowy | [🔗](https://github.com/joeflack4/workflowy-agent-integration "workflowy-agent-integration repo") | |
+| Low | Shared Claude skills (private) | My Claude Code skills, kept in sync with my Claude account | [🔗](https://github.com/joeflack4/shared-claude-skills "shared-claude-skills repo") | |
+| Low | Job hunt dashboard (private) | Job postings I track, clustered into role families (k-means) with a skill gap report, served as a web app over SQLite that rebuilds when the data changes. [[Article](docs/job-hunt.md)]| [🔗](https://github.com/joeflack4/job-hunt "job-hunt repo") | |
+| Low | Discord digest | Weekly summaries of busy Discord channels without a bot: background screenshots + on-device OCR, summarized by Claude | [🔗](discord-digest/) | |
 
 ## Contributions
 
