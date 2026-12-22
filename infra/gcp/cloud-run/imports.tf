@@ -2,10 +2,6 @@
 # Delete this file after the first successful apply. Keep the list to things that exist today:
 # a new demo added to var.demos later is created by Terraform, not imported.
 
-locals {
-  existing_demos = ["bch-growth-chart", "bch-lab-feed"]
-}
-
 import {
   for_each = local.services
   to       = google_project_service.enabled[each.value]
@@ -48,10 +44,4 @@ import {
 import {
   to = google_artifact_registry_repository.cloud_run_source_deploy
   id = "projects/${var.project_id}/locations/${var.region}/repositories/cloud-run-source-deploy"
-}
-
-import {
-  for_each = toset(local.existing_demos)
-  to       = google_cloud_run_v2_service.demo[each.value]
-  id       = "projects/${var.project_id}/locations/${var.region}/services/${each.value}"
 }

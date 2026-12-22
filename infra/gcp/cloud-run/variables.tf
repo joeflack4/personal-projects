@@ -33,16 +33,7 @@ variable "demos" {
     repo = string # GitHub repo that deploys it, for documentation and labels
     dir  = string # folder in that repo
   }))
-  default = {
-    "bch-growth-chart" = {
-      repo = "job-hunt-demo-projects-bch-fullstack-js"
-      dir  = "project-1-smart-growth-chart"
-    }
-    "bch-lab-feed" = {
-      repo = "job-hunt-demo-projects-bch-fullstack-js"
-      dir  = "project-2-hl7v2-lab-feed"
-    }
-  }
+  default = {}
 
   validation {
     condition     = alltrue([for name in keys(var.demos) : can(regex("^[a-z][a-z0-9-]{0,48}$", name))])
