@@ -5,7 +5,7 @@ Some repos below are private; those links work only for me.
 
 ## Projects
 
-| Project | Description | Repo | Demo |
+| Project | Description | Repo | Live |
 |---|---|:---:|:---:|
 | Genonaut | Recommender systems and perpetual generation for generative AI | [🔗](https://github.com/joeflack4/genonaut "Genonaut repo") | |
 | [CarePath](docs/carepath.md) | An AI-powered health record app with patient and admin sign-in, an AI assistant that answers from the record, SMART on FHIR growth charts, and an HL7 v2 lab feed (all synthetic data) | [🔗](https://github.com/joeflack4/CarePath "CarePath repo") | [🔗](https://jf4.dev/carepath "CarePath live demo") |
