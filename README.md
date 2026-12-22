@@ -32,9 +32,7 @@ Open source projects I've contributed to.
 | IJavascript | A JavaScript kernel for Jupyter notebooks | [🔗](https://github.com/n-riesco/ijavascript "IJavascript repo") |
 
 ## Infrastructure
-
-The [Terraform for the Google Cloud Run setup](infra/gcp/cloud-run/) that hosts my demos.
+The [Terraform for the Google Cloud Run setup](infra/gcp/cloud-run/) that hosts smaller apps. Bigger apps get their own infra (e.g. EKS).
 
 ## Docs
-
-- [Google Cloud Run infrastructure](docs/gcp-cloud-run-infra.md): how the demos are hosted, why it's built this way, and how to run the setup.
+- [Google Cloud Run infrastructure](docs/gcp-cloud-run-infra.md): how the small apps are hosted, why it's built this way, and how to run the setup.
