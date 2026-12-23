@@ -48,7 +48,7 @@ flowchart LR
 ## Cost
 
 [Agent skill costs](https://github.com/joeflack4/skill-costs) estimates what each skill costs across my computers. That work is moving into
-[my fork of Mission Control](https://github.com/joeflack4/mission-control), which already shows cost by session, sub-agent and skill on one
+[my fork of Mission Control](https://github.com/joeflack4/mission-control-center), which already shows cost by session, sub-agent and skill on one
 computer.
 
 ## Security
@@ -61,6 +61,6 @@ computer.
 
 - **Tests for these agents.** I check results, but there's no fixed set of cases that runs when a skill or model changes. CarePath's agent has
   one, and this setup should too.
-- **An off switch and spending limits.** These are next in [the plan for my fork](https://github.com/joeflack4/mission-control/blob/main/docs/plan.md).
+- **An off switch and spending limits.** These are next in [the plan for my fork](https://github.com/joeflack4/mission-control-center/blob/main/docs/plan.md).
 - **One view of both computers.** Today the dashboard covers one.
 - **Proof of completion everywhere.** My fork can check claims such as "the pull request is merged" against GitHub, but only when I ask it to.
