@@ -9,6 +9,7 @@ Some repos below are private; those links work only for me.
 |---|---|---|:---:|:---:|
 | Fair | Genonaut | Recommender systems and perpetual generation for generative AI | [🔗](https://github.com/joeflack4/genonaut "Genonaut repo") | |
 | Fair | CarePath | An AI-powered health record app: AI agents that fix missing lab results and review new ones with human approval, a console that checks what they did, an AI assistant that answers from the record, SMART on FHIR growth charts, and an HL7 v2 lab feed (all synthetic data) [[Article](docs/carepath.md)] | [🔗](https://github.com/joeflack4/CarePath "CarePath repo") | [🔗](https://jf4.dev/carepath "CarePath live demo") |
+| Fair | MultiPaaS (private) | One codebase for chatbots and agents in client apps: each client gets a separate copy with its own database and keys, and the service runs the model, applies rules, waits for a person where needed, limits cost and keeps history | [🔗](https://github.com/joeflack4/MultiPaaS "MultiPaaS repo") | |
 | Fair | Mission Control (fork) | A dashboard for AI coding agents, by [Builderz Labs](https://github.com/builderz-labs/mission-control). My fork checks what agents say they finished, shows sessions and sub-agents as a tree, and tracks cost per skill [[Plan](https://github.com/joeflack4/mission-control-center/blob/main/docs/plan.md)] | [🔗](https://github.com/joeflack4/mission-control-center "Mission Control fork") | |
 | Fair | My agent setup | How I run Claude Code agents on two computers and in the cloud: handing out work, control, failures and cost [[Article](docs/agent-setup.md)] | | |
 | Fair | XFormTest | A tool for creating and running automated tests of XForms, the survey form format used by Open Data Kit | [🔗](https://github.com/PMA-2020/xform-test "XFormTest repo") | |
@@ -26,6 +27,7 @@ Skills and technologies used in each project above.
 |---|---|
 | Genonaut | Python, FastAPI, SQLAlchemy, Alembic, Celery, Redis, PostgreSQL, ComfyUI, React, TypeScript, Vite, MUI, TanStack Query, Vitest, Playwright, pytest, Terraform, AWS (ECS, RDS, ElastiCache, ALB, ECR, S3, CloudFront, VPC, IAM), Docker, GitHub Actions |
 | [CarePath](docs/carepath.md) | Python, FastAPI, React, TypeScript, Vite, Tailwind, Qwen3 (Hugging Face), torch, transformers, llama-cpp-python, SMART on FHIR, HL7 FHIR R4, HL7 v2 (MLLP), OAuth 2.0, LOINC, REST API, RAG, AI agents (tool calling, evaluation, outcome verification, human approval, guardrails, audit trails), Google Cloud Run, AWS (EKS, CloudFront, S3, IAM, VPC), Terraform, MongoDB, Docker, Kubernetes, GitHub Actions |
+| MultiPaaS | Python, FastAPI, Pydantic AI, PostgreSQL, TypeScript, Node.js, REST API, PyJWT, JSON Schema, pytest, Docker, Google Cloud Run, GitHub Actions, AI agents (tool calling, human approval, guardrails, cost limits, audit trails) |
 | Mission Control (fork) | TypeScript, Next.js, React, Node.js, SQLite, AI agents (outcome verification, observability, cost tracking) |
 | [My agent setup](docs/agent-setup.md) | Claude Code, AI agents, orchestration, MCP, skills, scheduled tasks, cost tracking |
 | XFormTest | Java, Gradle, Maven, JavaRosa, XForms, ODK, Python, Sphinx, pyxform, Make |
