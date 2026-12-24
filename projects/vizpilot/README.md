@@ -43,7 +43,7 @@ One feature came later, at Joe's request: publishing a chart to a public link, w
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     browser["<b>Browser</b><br/>React app<br/>D3 and Observable Plot draw the charts"]
 
     subgraph run["Google Cloud Run"]
