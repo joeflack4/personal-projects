@@ -43,10 +43,11 @@ One feature came later, at Joe's request: publishing a chart to a public link, w
 ## How it works
 
 ```mermaid
-flowchart TB
+flowchart LR
     browser["<b>Browser</b><br/>React app<br/>D3 and Observable Plot draw the charts"]
 
     subgraph run["Google Cloud Run"]
+        direction TB
         app["<b>VizPilot server</b><br/>TypeScript on Node.js (Express)<br/>accounts, datasets, charts, history, chat"]
         agents["<b>Agent service</b><br/>Python: VizPilot's own copy of MultiPaaS<br/>runs the model, applies limits"]
     end
