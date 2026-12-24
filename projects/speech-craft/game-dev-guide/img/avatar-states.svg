@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Helper avatar: what each state looks like</title>
+<defs><marker id="a22303C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#22303C"/></marker><marker id="a2F6DB5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2F6DB5"/></marker><marker id="a4E9A51" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4E9A51"/></marker><marker id="aD9822B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#D9822B"/></marker><marker id="aC0453B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#C0453B"/></marker></defs>
+<rect width="800" height="400" fill="#F7F5EF"/>
+<text x="24" y="34" font-size="18" fill="#22303C" text-anchor="start" font-weight="700">Helper avatar: what each state looks like</text>
+<rect x="20" y="60" width="136" height="190" rx="10" fill="#B9C0C5" fill-opacity="0.14" stroke="#B9C0C5" stroke-width="1.8"/>
+<rect x="56" y="84" width="64" height="56" rx="12" fill="#FFFFFF" fill-opacity="1" stroke="#22303C" stroke-width="2"/>
+<line x1="88" y1="84" x2="88" y2="72" stroke="#22303C" stroke-width="2"/>
+<circle cx="88" cy="70" r="4" fill="#22303C"/>
+<circle cx="75" cy="108" r="5.5" fill="#22303C"/>
+<circle cx="101" cy="108" r="5.5" fill="#22303C"/>
+<path d="M 80 126 Q 88 134 96 126" fill="none" fill-opacity="1" stroke="#22303C" stroke-width="2"/>
+<text x="88" y="170" font-size="14.5" fill="#22303C" text-anchor="middle" font-weight="700">Idle</text>
+<text x="88" y="194" font-size="11.5" fill="#22303C" text-anchor="middle" font-weight="400">slow bob, blinks,</text>
+<text x="88" y="209.525" font-size="11.5" fill="#22303C" text-anchor="middle" font-weight="400">glances at the player</text>
+<line x1="157" y1="155" x2="175" y2="155" stroke="#22303C" stroke-width="2" marker-end="url(#a22303C)"/>
+<rect x="176" y="60" width="136" height="190" rx="10" fill="#2F6DB5" fill-opacity="0.14" stroke="#2F6DB5" stroke-width="1.8"/>
+<rect x="212" y="84" width="64" height="56" rx="12" fill="#FFFFFF" fill-opacity="1" stroke="#22303C" stroke-width="2"/>
+<line x1="244" y1="84" x2="244" y2="72" stroke="#22303C" stroke-width="2"/>
+<circle cx="244" cy="70" r="4" fill="#2F6DB5"/>
+<circle cx="231" cy="108" r="8" fill="#22303C"/>
+<circle cx="257" cy="108" r="8" fill="#22303C"/>
+<path d="M 236 126 Q 244 134 252 126" fill="none" fill-opacity="1" stroke="#22303C" stroke-width="2"/>
+<text x="244" y="170" font-size="14.5" fill="#22303C" text-anchor="middle" font-weight="700">Listening</text>
+<text x="244" y="194" font-size="11.5" fill="#22303C" text-anchor="middle" font-weight="400">leans in, looks at</text>
+<text x="244" y="209.525" font-size="11.5" fill="#22303C" text-anchor="middle" font-weight="400">the player, eyes wide</text>
+<line x1="313" y1="155" x2="331" y2="155" stroke="#22303C" stroke-width="2" marker-end="url(#a22303C)"/>
+<rect x="332" y="60" width="136" height="190" rx="10" fill="#D9822B" fill-opacity="0.14" stroke="#D9822B" stroke-width="1.8"/>
+<rect x="368" y="84" width="64" height="56" rx="12" fill="#FFFFFF" fill-opacity="1" stroke="#22303C" stroke-width="2"/>
+<line x1="400" y1="84" x2="400" y2="72" stroke="#22303C" stroke-width="2"/>
+<circle cx="400" cy="70" r="4" fill="#D9822B"/>
+<rect x="387" y="108" width="12" height="7" rx="3" fill="#22303C" fill-opacity="1" stroke="#22303C" stroke-width="1"/>
+<rect x="413" y="108" width="12" height="7" rx="3" fill="#22303C" fill-opacity="1" stroke="#22303C" stroke-width="1"/>
+<path d="M 392 126 Q 400 126 408 126" fill="none" fill-opacity="1" stroke="#22303C" stroke-width="2"/>
+<text x="400" y="170" font-size="14.5" fill="#22303C" text-anchor="middle" font-weight="700">Thinking</text>
+<text x="400" y="194" font-size="11.5" fill="#22303C" text-anchor="middle" font-weight="400">looks at the block it</text>
+<text x="400" y="209.525" font-size="11.5" fill="#22303C" text-anchor="middle" font-weight="400">thinks you mean</text>
+<line x1="469" y1="155" x2="487" y2="155" stroke="#22303C" stroke-width="2" marker-end="url(#a22303C)"/>
+<rect x="488" y="60" width="136" height="190" rx="10" fill="#4E9A51" fill-opacity="0.14" stroke="#4E9A51" stroke-width="1.8"/>
+<rect x="524" y="84" width="64" height="56" rx="12" fill="#FFFFFF" fill-opacity="1" stroke="#22303C" stroke-width="2"/>
+<line x1="556" y1="84" x2="556" y2="72" stroke="#22303C" stroke-width="2"/>
+<circle cx="556" cy="70" r="4" fill="#4E9A51"/>
+<circle cx="549" cy="108" r="5.5" fill="#22303C"/>
+<circle cx="575" cy="108" r="5.5" fill="#22303C"/>
+<path d="M 548 126 Q 556 134 564 126" fill="none" fill-opacity="1" stroke="#22303C" stroke-width="2"/>
+<text x="556" y="170" font-size="14.5" fill="#22303C" text-anchor="middle" font-weight="700">Acting</text>
+<text x="556" y="194" font-size="11.5" fill="#22303C" text-anchor="middle" font-weight="400">faces the build site,</text>
+<text x="556" y="209.525" font-size="11.5" fill="#22303C" text-anchor="middle" font-weight="400">particles, bounces</text>
+<line x1="625" y1="155" x2="643" y2="155" stroke="#22303C" stroke-width="2" marker-end="url(#a22303C)"/>
+<rect x="644" y="60" width="136" height="190" rx="10" fill="#C0453B" fill-opacity="0.14" stroke="#C0453B" stroke-width="1.8"/>
+<rect x="680" y="84" width="64" height="56" rx="12" fill="#FFFFFF" fill-opacity="1" stroke="#22303C" stroke-width="2"/>
+<line x1="712" y1="84" x2="712" y2="72" stroke="#22303C" stroke-width="2"/>
+<circle cx="712" cy="70" r="4" fill="#C0453B"/>
+<path d="M 692 113 L 699 104 L 706 113" fill="none" fill-opacity="1" stroke="#22303C" stroke-width="2.5"/>
+<path d="M 718 113 L 725 104 L 732 113" fill="none" fill-opacity="1" stroke="#22303C" stroke-width="2.5"/>
+<path d="M 704 126 Q 712 134 720 126" fill="none" fill-opacity="1" stroke="#22303C" stroke-width="2"/>
+<text x="712" y="170" font-size="14.5" fill="#22303C" text-anchor="middle" font-weight="700">Reacting</text>
+<text x="712" y="194" font-size="11.5" fill="#22303C" text-anchor="middle" font-weight="400">happy hop, or a</text>
+<text x="712" y="209.525" font-size="11.5" fill="#22303C" text-anchor="middle" font-weight="400">shrug if it failed</text>
+<path d="M 712 254 L 712 284 L 88 284 L 88 254" fill="none" fill-opacity="1" stroke="#22303C" stroke-width="1.6" marker-end="url(#a22303C)"/>
+<text x="400" y="277" font-size="12.5" fill="#22303C" text-anchor="middle" font-weight="400">done: back to idle</text>
+<text x="24" y="322" font-size="13" fill="#22303C" text-anchor="start" font-weight="400">Only two signals drive all of this: which state the pipeline is in, and which point in the world to look at.</text>
+<text x="24" y="344" font-size="13" fill="#22303C" text-anchor="start" font-weight="400">Easing between poses matters more than detail. A box with eyes that looks at the right tree seems attentive;</text>
+<text x="24" y="362" font-size="13" fill="#22303C" text-anchor="start" font-weight="400">a detailed model that stares past it does not.</text>
+</svg>

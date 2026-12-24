@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Three frames against a 60 Hz screen</title>
+<defs><marker id="a22303C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#22303C"/></marker><marker id="a2F6DB5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2F6DB5"/></marker><marker id="a4E9A51" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4E9A51"/></marker><marker id="aD9822B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#D9822B"/></marker><marker id="aC0453B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#C0453B"/></marker></defs>
+<rect width="800" height="290" fill="#F7F5EF"/>
+<text x="24" y="34" font-size="18" fill="#22303C" text-anchor="start" font-weight="700">Three frames against a 60 Hz screen</text>
+<line x1="40" y1="62" x2="40" y2="190" stroke="#B9C0C5" stroke-width="2"/>
+<text x="40" y="206" font-size="12" fill="#22303C" text-anchor="middle" font-weight="400">0.0 ms</text>
+<line x1="220" y1="62" x2="220" y2="190" stroke="#B9C0C5" stroke-width="2"/>
+<text x="220" y="206" font-size="12" fill="#22303C" text-anchor="middle" font-weight="400">16.7 ms</text>
+<line x1="400" y1="62" x2="400" y2="190" stroke="#B9C0C5" stroke-width="2"/>
+<text x="400" y="206" font-size="12" fill="#22303C" text-anchor="middle" font-weight="400">33.4 ms</text>
+<line x1="580" y1="62" x2="580" y2="190" stroke="#B9C0C5" stroke-width="2"/>
+<text x="580" y="206" font-size="12" fill="#22303C" text-anchor="middle" font-weight="400">50.1 ms</text>
+<line x1="760" y1="62" x2="760" y2="190" stroke="#B9C0C5" stroke-width="2"/>
+<text x="760" y="206" font-size="12" fill="#22303C" text-anchor="middle" font-weight="400">66.8 ms</text>
+<rect x="40" y="90" width="22" height="56" rx="0" fill="#D9822B" fill-opacity="0.25" stroke="#D9822B" stroke-width="1.5"/>
+<text x="51" y="123" font-size="12" fill="#22303C" text-anchor="middle" font-weight="600">in</text>
+<rect x="62" y="90" width="48" height="56" rx="0" fill="#4E9A51" fill-opacity="0.25" stroke="#4E9A51" stroke-width="1.5"/>
+<text x="86" y="123" font-size="12" fill="#22303C" text-anchor="middle" font-weight="600">update</text>
+<rect x="110" y="90" width="60" height="56" rx="0" fill="#2F6DB5" fill-opacity="0.25" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="140" y="123" font-size="12" fill="#22303C" text-anchor="middle" font-weight="600">render</text>
+<text x="195" y="123" font-size="12" fill="#22303C" text-anchor="middle" font-weight="400">idle</text>
+<rect x="220" y="90" width="22" height="56" rx="0" fill="#D9822B" fill-opacity="0.25" stroke="#D9822B" stroke-width="1.5"/>
+<text x="231" y="123" font-size="12" fill="#22303C" text-anchor="middle" font-weight="600">in</text>
+<rect x="242" y="90" width="52" height="56" rx="0" fill="#4E9A51" fill-opacity="0.25" stroke="#4E9A51" stroke-width="1.5"/>
+<text x="268" y="123" font-size="12" fill="#22303C" text-anchor="middle" font-weight="600">update</text>
+<rect x="294" y="90" width="58" height="56" rx="0" fill="#2F6DB5" fill-opacity="0.25" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="323" y="123" font-size="12" fill="#22303C" text-anchor="middle" font-weight="600">render</text>
+<rect x="400" y="90" width="22" height="56" rx="0" fill="#D9822B" fill-opacity="0.25" stroke="#D9822B" stroke-width="1.5"/>
+<text x="411" y="123" font-size="12" fill="#22303C" text-anchor="middle" font-weight="600">in</text>
+<rect x="422" y="90" width="130" height="56" rx="0" fill="#4E9A51" fill-opacity="0.25" stroke="#4E9A51" stroke-width="1.5"/>
+<text x="487" y="123" font-size="12" fill="#22303C" text-anchor="middle" font-weight="600">update (slow: 12 ms)</text>
+<rect x="552" y="90" width="62" height="56" rx="0" fill="#2F6DB5" fill-opacity="0.25" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="583" y="123" font-size="12" fill="#22303C" text-anchor="middle" font-weight="600">render</text>
+<line x1="580" y1="72" x2="580" y2="160" stroke="#C0453B" stroke-width="3"/>
+<text x="590" y="74" font-size="12" fill="#C0453B" text-anchor="start" font-weight="600">missed: old image stays</text>
+<text x="690" y="123" font-size="12" fill="#22303C" text-anchor="middle" font-weight="400">waits for next refresh</text>
+<text x="40" y="238" font-size="13" fill="#22303C" text-anchor="start" font-weight="400">Each frame reads input, updates the world, then draws it. Frames 1 and 2 finish early and wait.</text>
+<text x="40" y="260" font-size="13" fill="#22303C" text-anchor="start" font-weight="400">Frame 3 needs about 20 ms, so its image arrives one refresh late. The player sees a stutter.</text>
+</svg>

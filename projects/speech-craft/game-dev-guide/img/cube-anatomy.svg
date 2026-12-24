@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>One block: faces, triangles, normals and UVs</title>
+<defs><marker id="a22303C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#22303C"/></marker><marker id="a2F6DB5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2F6DB5"/></marker><marker id="a4E9A51" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4E9A51"/></marker><marker id="aD9822B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#D9822B"/></marker><marker id="aC0453B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#C0453B"/></marker></defs>
+<rect width="800" height="370" fill="#F7F5EF"/>
+<text x="24" y="34" font-size="18" fill="#22303C" text-anchor="start" font-weight="700">One block: faces, triangles, normals and UVs</text>
+<polygon points="90,140 220,140 220,270 90,270" fill="#D9822B" fill-opacity="0.3" stroke="#22303C" stroke-width="1.8"/>
+<polygon points="90,140 150,95 280,95 220,140" fill="#4E9A51" fill-opacity="0.45" stroke="#22303C" stroke-width="1.8"/>
+<polygon points="220,140 280,95 280,225 220,270" fill="#D9822B" fill-opacity="0.5" stroke="#22303C" stroke-width="1.8"/>
+<line x1="90" y1="270" x2="220" y2="140" stroke="#C0453B" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="90" cy="270" r="5" fill="#22303C"/>
+<text x="68" y="284" font-size="13" fill="#22303C" text-anchor="start" font-weight="700">v0</text>
+<circle cx="220" cy="270" r="5" fill="#22303C"/>
+<text x="224" y="288" font-size="13" fill="#22303C" text-anchor="start" font-weight="700">v1</text>
+<circle cx="220" cy="140" r="5" fill="#22303C"/>
+<text x="228" y="156" font-size="13" fill="#22303C" text-anchor="start" font-weight="700">v2</text>
+<circle cx="90" cy="140" r="5" fill="#22303C"/>
+<text x="66" y="142" font-size="13" fill="#22303C" text-anchor="start" font-weight="700">v3</text>
+<text x="120" y="180" font-size="12" fill="#22303C" text-anchor="start" font-weight="400">triangle 2</text>
+<text x="150" y="250" font-size="12" fill="#22303C" text-anchor="start" font-weight="400">triangle 1</text>
+<line x1="185" y1="117" x2="185" y2="62" stroke="#2F6DB5" stroke-width="2.5" marker-end="url(#a2F6DB5)"/>
+<text x="194" y="72" font-size="12" fill="#2F6DB5" text-anchor="start" font-weight="600">normal (0, 1, 0)</text>
+<text x="40" y="315" font-size="13" fill="#22303C" text-anchor="start" font-weight="400">6 faces x 2 triangles = 12 triangles.</text>
+<text x="40" y="335" font-size="13" fill="#22303C" text-anchor="start" font-weight="400">Hard edges need 4 vertices per face: 24, not 8.</text>
+<text x="420" y="76" font-size="14" fill="#22303C" text-anchor="start" font-weight="700">Texture atlas: one image, many tiles</text>
+<rect x="420" y="92" width="50" height="50" rx="0" fill="#4E9A51" fill-opacity="0.45" stroke="#22303C" stroke-width="1.2"/>
+<rect x="470" y="92" width="50" height="50" rx="0" fill="#D9822B" fill-opacity="0.45" stroke="#22303C" stroke-width="1.2"/>
+<rect x="520" y="92" width="50" height="50" rx="0" fill="#B9C0C5" fill-opacity="0.45" stroke="#22303C" stroke-width="1.2"/>
+<rect x="570" y="92" width="50" height="50" rx="0" fill="#2F6DB5" fill-opacity="0.45" stroke="#22303C" stroke-width="1.2"/>
+<rect x="420" y="142" width="50" height="50" rx="0" fill="#FFFFFF" fill-opacity="0.6" stroke="#22303C" stroke-width="0.8"/>
+<rect x="470" y="142" width="50" height="50" rx="0" fill="#FFFFFF" fill-opacity="0.6" stroke="#22303C" stroke-width="0.8"/>
+<rect x="520" y="142" width="50" height="50" rx="0" fill="#FFFFFF" fill-opacity="0.6" stroke="#22303C" stroke-width="0.8"/>
+<rect x="570" y="142" width="50" height="50" rx="0" fill="#FFFFFF" fill-opacity="0.6" stroke="#22303C" stroke-width="0.8"/>
+<rect x="420" y="192" width="50" height="50" rx="0" fill="#FFFFFF" fill-opacity="0.6" stroke="#22303C" stroke-width="0.8"/>
+<rect x="470" y="192" width="50" height="50" rx="0" fill="#FFFFFF" fill-opacity="0.6" stroke="#22303C" stroke-width="0.8"/>
+<rect x="520" y="192" width="50" height="50" rx="0" fill="#FFFFFF" fill-opacity="0.6" stroke="#22303C" stroke-width="0.8"/>
+<rect x="570" y="192" width="50" height="50" rx="0" fill="#FFFFFF" fill-opacity="0.6" stroke="#22303C" stroke-width="0.8"/>
+<rect x="420" y="242" width="50" height="50" rx="0" fill="#FFFFFF" fill-opacity="0.6" stroke="#22303C" stroke-width="0.8"/>
+<rect x="470" y="242" width="50" height="50" rx="0" fill="#FFFFFF" fill-opacity="0.6" stroke="#22303C" stroke-width="0.8"/>
+<rect x="520" y="242" width="50" height="50" rx="0" fill="#FFFFFF" fill-opacity="0.6" stroke="#22303C" stroke-width="0.8"/>
+<rect x="570" y="242" width="50" height="50" rx="0" fill="#FFFFFF" fill-opacity="0.6" stroke="#22303C" stroke-width="0.8"/>
+<rect x="470" y="92" width="50" height="50" rx="0" fill="none" fill-opacity="1" stroke="#C0453B" stroke-width="3"/>
+<text x="445" y="310" font-size="12" fill="#22303C" text-anchor="start" font-weight="400"></text>
+<text x="575" y="318" font-size="12" fill="#22303C" text-anchor="start" font-weight="700">U</text>
+<line x1="420" y1="300" x2="620" y2="300" stroke="#22303C" stroke-width="1.2" marker-end="url(#a22303C)"/>
+<line x1="412" y1="292" x2="412" y2="92" stroke="#22303C" stroke-width="1.2" marker-end="url(#a22303C)"/>
+<text x="404" y="190" font-size="12" fill="#22303C" text-anchor="end" font-weight="700">V</text>
+<rect x="650" y="96" width="16" height="16" rx="0" fill="#4E9A51" fill-opacity="0.45" stroke="#22303C" stroke-width="1"/>
+<text x="674" y="109" font-size="13" fill="#22303C" text-anchor="start" font-weight="400">grass top</text>
+<rect x="650" y="124" width="16" height="16" rx="0" fill="#D9822B" fill-opacity="0.45" stroke="#22303C" stroke-width="1"/>
+<text x="674" y="137" font-size="13" fill="#22303C" text-anchor="start" font-weight="400">dirt</text>
+<rect x="650" y="152" width="16" height="16" rx="0" fill="#B9C0C5" fill-opacity="0.45" stroke="#22303C" stroke-width="1"/>
+<text x="674" y="165" font-size="13" fill="#22303C" text-anchor="start" font-weight="400">stone</text>
+<rect x="650" y="180" width="16" height="16" rx="0" fill="#2F6DB5" fill-opacity="0.45" stroke="#22303C" stroke-width="1"/>
+<text x="674" y="193" font-size="13" fill="#22303C" text-anchor="start" font-weight="400">water</text>
+<text x="650" y="232" font-size="12" fill="#22303C" text-anchor="start" font-weight="700">Dirt face UVs:</text>
+<text x="650" y="250" font-size="12" fill="#22303C" text-anchor="start" font-weight="400">U 0.25 to 0.50</text>
+<text x="650" y="266.2" font-size="12" fill="#22303C" text-anchor="start" font-weight="400">V 0.75 to 1.00</text>
+<text x="420" y="342" font-size="13" fill="#22303C" text-anchor="start" font-weight="400">Each vertex carries a UV: where on the image it samples.</text>
+</svg>
