@@ -1,6 +1,8 @@
-# Job hunt dashboard
+# Seekr (job hunt dashboard)
 
-Repo: [job-hunt](https://github.com/joeflack4/job-hunt) (private).
+Repo: [job-hunt](https://github.com/joeflack4/job-hunt) (private). Live: [jf4.dev/seekr](https://jf4.dev/seekr).
+
+Since this was written, the dashboard has become Seekr, a web app that anyone can sign up to: each account brings its own postings, kept apart in Postgres with row-level security. What follows describes the first, single-user version.
 
 A plain-text corpus of the job postings I track, with analyses and a web app on top: a map of role families from clustering the postings, a skill gap report against my résumé, and full-text search. A pipeline rebuilds a SQLite database from the postings and redeploys the app to Cloud Run only when the inputs change.
 
