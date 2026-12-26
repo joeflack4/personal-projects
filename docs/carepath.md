@@ -17,6 +17,9 @@ An AI-powered health record app. All data is synthetic. In the live demo it's ca
 - **Agent console:** shows what the agent said it fixed next to what the record confirms, each case step by step, and an on, ask or
   off setting for each tool. The server applies the settings, not the prompt.
 - **AI assistant over the health record:** answers questions about a patient's visits, labs and growth, with a chat history.
+- **Support copilot:** a small robot in the corner answers questions about using the app, with links to the passages of the user guide it used.
+  The guide is synced from GitHub into the app's own Postgres tables, with its articles, sections, links and formatting kept, so a
+  question never waits on GitHub. Each user can switch it off in their settings.
 - **SMART on FHIR growth charts:** pediatric height, weight and BMI on CDC 2000 percentile curves, read from the app's own FHIR
   R4 server with OAuth 2.0 and PKCE, or from the public SMART sandbox.
 - **HL7 v2 lab feed:** receives synthetic lab messages over MLLP, answers each one, and stores results as FHIR Observations with
