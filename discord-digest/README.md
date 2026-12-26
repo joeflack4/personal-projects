@@ -7,6 +7,8 @@ into a de-duplicated transcript that Claude then summarizes.
 
 Channels: **Darkshapes → #home** and **#ai**.
 Schedule: weekly, Saturday 2:00 PM (local Claude desktop scheduled task).
+Period: always the last 7 days (start date = run date minus 7), even after skipped
+or failed runs.
 
 ## Why screenshots + OCR
 - No bot: one would have to be installed on the server.
@@ -58,4 +60,5 @@ Requires macOS and [uv](https://docs.astral.sh/uv/) (dependencies install on fir
 
 ## Last run
 The last run date per channel lives in `data/state.json` (gitignored so weekly runs
-don't need a commit). Check it with `./discord-digest state get`.
+don't need a commit). Check it with `./discord-digest state get`. It is only a log:
+it does not set the start date of the next digest.
