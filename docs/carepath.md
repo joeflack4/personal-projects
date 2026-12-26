@@ -37,6 +37,14 @@ HL7 v2 messages, CSV eligibility files and X12-style claims go through one pipel
 One setting deploys it to Google Cloud Run or to AWS EKS, with Terraform. The claims files follow the style of X12, but aren't certified to the
 standard.
 
+## Guideline and policy search
+
+A LangGraph agent answers questions over public clinical guidelines and payer policy documents. The documents are split into passages and stored in
+Postgres with pgvector embeddings, and the agent has tools to search them. It's served by a FastAPI service and by an MCP server.
+
+An evaluation harness runs a fixed set of questions with known answers, and measures how often the right passage is found and whether each answer is
+supported by it. Nothing in it is medical advice.
+
 ## How the agent is tested
 
 There are 21 cases, some with planted faults, and code judges the results against the patient's record. Each version
