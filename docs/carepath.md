@@ -25,6 +25,18 @@ An AI-powered health record app. All data is synthetic. In the live demo it's ca
 - **HL7 v2 lab feed:** receives synthetic lab messages over MLLP, answers each one, and stores results as FHIR Observations with
   LOINC codes. New results appear on the patient's page as they arrive.
 
+## Health data pipeline
+
+HL7 v2 messages, CSV eligibility files and X12-style claims go through one pipeline:
+
+1. Each message or file lands in a Kafka topic. Sending the same record twice doesn't store it twice.
+2. Airflow DAGs check the records, map them to FHIR resources and load PostgreSQL.
+3. dbt tests check what was loaded, such as "every claim has a known patient".
+4. Rejected records go to a review page, where a person fixes and replays them.
+
+One setting deploys it to Google Cloud Run or to AWS EKS, with Terraform. The claims files follow the style of X12, but aren't certified to the
+standard.
+
 ## How the agent is tested
 
 There are 21 cases, some with planted faults, and code judges the results against the patient's record. Each version
