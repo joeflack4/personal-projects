@@ -38,4 +38,8 @@ Python (FastAPI) and React, with newer pages in TypeScript, on one shared FHIR r
 Face, and their cases are kept in Postgres. The same code runs as a single service on Google Cloud Run, or as
 separate services with MongoDB on AWS EKS.
 
+The agents can also run on AWS, with Amazon Bedrock as the model provider and a Temporal workflow for the approval step, so a case that waits for a
+person survives a restart. Two separate settings choose where the app runs (Cloud Run or EKS) and where the agents run (Cloud Run, or Bedrock with
+Temporal). Terraform sets up the AWS side. It was deployed, tested and recorded, then torn down to save cost.
+
 The growth chart and lab feed began as two standalone demos and are now part of CarePath.
