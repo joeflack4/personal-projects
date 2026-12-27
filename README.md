@@ -27,7 +27,7 @@ Some repos below are private; those links work only for me.
 
 ## Project Skills
 
-Skills and technologies used in each project above.
+Skills and technologies used in each project above. `make skills` lists them; `make skills-diff SINCE=<date or commit>` shows the new ones.
 
 | Project | Skills |
 |---|---|
