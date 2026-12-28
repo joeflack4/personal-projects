@@ -24,7 +24,7 @@ Some repos below are private; those links work only for me.
 | Low | Discord digest | Weekly summaries of busy Discord channels without a bot: background screenshots + on-device OCR, summarized by Claude | [🔗](discord-digest/) | |
 | Low | Yearlift (private) | Research, a dashboard and an action plan on longevity: ranked papers, a map of the science, interventions and biomarkers, each claim with its sources, and a search of journals and trial registries for more. Informational only, not medical advice | [🔗](https://github.com/joeflack4/longevity "longevity repo") | [🔗](https://jf4.dev/longevity "Yearlift live demo") |
 | Low | Security dashboard (private) | A dashboard for my own use: the security issues found in each of my apps and a fix proposed for each, in plain language | [🔗](https://github.com/joeflack4/security-dashboard "security-dashboard repo") | |
-| Low | Content Desk | A local app for deciding what to post, and in what order: content ideas from GitHub issues beside the drafts, articles and videos on disk, with filters, an editor, priorities that sync back to GitHub, and a chat where a local Claude agent helps edit the posts | [🔗](https://github.com/joeflack4/content-desk "content-desk repo") | |
+| Low | Content Desk | An open source (MIT), local app for deciding what to post, and in what order: content ideas from GitHub issues beside the drafts, articles and videos on disk, with filters, an editor, priorities that sync back to GitHub, and a chat where a local Claude agent helps edit the posts | [🔗](https://github.com/joeflack4/content-desk "content-desk repo") | |
 
 ## Project Skills
 
