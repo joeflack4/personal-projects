@@ -7,7 +7,7 @@ clicking or by asking an AI assistant. Joe Flack wrote the brief. Claude, workin
 designed, built and deployed the first version on December 23, 2026. The first live sign-up test ran about half an hour after the
 work started. This page was also written by Claude, from the code and the session's own records.
 
-**Try it:** https://jf4.dev/vizpilot (the first visit after a quiet spell takes 5 to 10 seconds). The code is in a private repo.
+**Try it:** https://jf4.dev/vizpilot (the first visit after a quiet spell takes 5 to 10 seconds). The code is at [jiggie-labs/vizpilot](https://github.com/jiggie-labs/vizpilot).
 
 - [What the brief asked for](#what-the-brief-asked-for)
 - [How it works](#how-it-works)
