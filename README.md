@@ -71,3 +71,7 @@ The [Terraform for the Google Cloud Run setup](infra/gcp/cloud-run/) that hosts 
 
 ## Docs
 - [Google Cloud Run infrastructure](docs/gcp-cloud-run-infra.md): how the small apps are hosted, why it's built this way, and how to run the setup.
+
+## Issues
+
+[Issues](https://github.com/joeflack4/personal-projects/issues). For Joe: the [board](https://jf4.dev/projects-board), and the [private board](https://jf4.dev/projects-private-board) with its [private repo](https://github.com/joeflack4/personal-projects-private) for security, accounts and hosting.
